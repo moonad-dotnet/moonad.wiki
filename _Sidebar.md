@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](https://github.com/2hit-io/moonad/wiki)
 - [Installing]()
 - [Monads]()
     - [Choice]()
