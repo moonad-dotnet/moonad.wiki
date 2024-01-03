@@ -1,6 +1,6 @@
 - [Home](https://github.com/2hit-io/moonad/wiki)
 - [Installing]()
-- [Monads]()
+- Monads
     - [Choice]()
     - [Result]()
     - [Option]()
